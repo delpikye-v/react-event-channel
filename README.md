@@ -1,7 +1,6 @@
 # 📡 react-event-channel-z
 
-[![NPM](https://img.shields.io/npm/v/react-event-channel-z.svg)](https://www.npmjs.com/package/react-event-channel-z)\
-![Downloads](https://img.shields.io/npm/dt/react-event-channel-z.svg)
+[![NPM](https://img.shields.io/npm/v/react-event-channel-z.svg)](https://www.npmjs.com/package/react-event-channel-z) ![Downloads](https://img.shields.io/npm/dt/react-event-channel-z.svg)
 
 [LIVE EXAMPLE](https://codesandbox.io/p/sandbox/6w6wtk)
 
